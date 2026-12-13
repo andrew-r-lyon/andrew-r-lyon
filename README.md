@@ -22,7 +22,7 @@ I have experience analyzing operational data, developing performance metrics, an
 
 ## Featured Projects
 
-### [Coffee Shop Exploratory Operational Analysis](project_1_link)
+### [Coffeehouse Exploratory Operational Analysis](project_1_link)
 
 ![Project 1 Screenshot](project_1_screenshot_url)
 
