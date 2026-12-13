@@ -1,6 +1,6 @@
 # Hi, I'm Andy! 👋
 
-### About Me
+## About Me
 
 I'm an economics graduate with a background in business operations and management, transitioning into data analytics and business intelligence.
 
@@ -22,17 +22,21 @@ I have experience analyzing operational data, developing performance metrics, an
 
 ## Featured Projects
 
-### [Coffeehouse Exploratory Operational Analysis](project_1_link)
+### [Coffeehouse Operational Performance Analysis](project_1_link)
 
 ![Project 1 Screenshot](project_1_screenshot_url)
 
-**Coffee Shop Exploratory Operational Analysis** is a **[brief project description** built with **[technologies used]**. This project demonstrates my ability to **[skills demonstrated by the project]**. You can check out the repository [here](project_1_repository_link).
+This project is an analysis of raw transaction data from 2 different POS systems using Power Query and Power BI. It demonstrates an end-to-end approach to data analytics, including ETL processes, data modeling, DAX development, and data storytelling through interactive visualizations.
 
-### [Project 2 Title](project_2_link)
+Explore the project repository [here](project_1_repository_link).
+
+### [Coffeehouse Operating Hours Optimization](project_2_link)
 
 ![Project 2 Screenshot](project_2_screenshot_url)
 
-**[Project 2 Title]** is a **[brief project description]** built with **[technologies used]**. This project showcases my skills in **[skills demonstrated by the project]**. You can check out the repository [here](project_2_repository_link).
+This project explores the use of Excel and exported POS data to identify patterns in sales performance by day and hour of the week. Built using Excel PivotTables, it demonstrates data cleaning, transformation, exploratory analysis, and the use of historical sales trends to evaluate operating hours and inform business decisions.
+
+See more from this project's repository [here](project_2_repository_link).
 
 ## Contact Me
 
