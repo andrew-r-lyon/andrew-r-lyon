@@ -1,34 +1,32 @@
-# Hi there, I'm [Your Name]! 👋
+# Hi, I'm Andy! 👋
 
-![Banner Image](your_banner_image_url_here)
+### About Me
 
-## About Me 🚀
+I'm an economics graduate with a background in business operations and management, transitioning into data analytics and business intelligence.
 
-I'm a passionate **[Your Job Title / Developer Role]** with experience in **[technologies you're proficient in]**. I love tackling complex problems, learning new skills, and collaborating with diverse teams to create innovative solutions.
+I have experience analyzing operational data, developing performance metrics, and using data to support business decisions. I'm particularly interested in turning complex datasets into actionable insights that improve operational efficiency and business performance.
 
-- 🌱 Currently learning: **[new technologies or skills you're currently learning]**
-- 🔭 Working on: **[current projects or side-projects]**
-- 🌍 Languages: **[programming languages and human languages you speak]**
-- 📫 How to reach me: **[your email address or other contact information]**
-- ⚡ Fun fact: **[a fun fact about yourself]**
+**Education:** Bachelor's of Business Administration in Economics, Minor in Mathematics from the University of North Dakota
 
-## My Skills 🧠
+**Certifications:** Microsoft Certified: Power BI Data Analyst Associate (PL-300)
 
-![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+**Career Interests & Aspirations:** Business intelligence, operational analytics, data visualization & process improvement
 
-*Replace the above skill badges with your own skills and expertise. To create more badges, use [checkout this repo](https://github.com/alexandresanlim/Badges4-README.md-Profile).*
+## Key Competencies
 
-## Featured Projects 💻
+**Business Intelligence:** Power BI, DAX, dashboard development, stakeholder management
 
-### [Project 1 Title](project_1_link)
+**Data Preparation:** Excel, Power Query, M language, SQL, data cleaning & transformation
+
+**Data Analysis:** KPI development, trend analysis, root cause analysis, process improvement
+
+## Featured Projects
+
+### [Coffee Shop Exploratory Operational Analysis](project_1_link)
 
 ![Project 1 Screenshot](project_1_screenshot_url)
 
-**[Project 1 Title]** is a **[brief project description]** built with **[technologies used]**. This project demonstrates my ability to **[skills demonstrated by the project]**. You can check out the repository [here](project_1_repository_link).
+**Coffee Shop Exploratory Operational Analysis** is a **[brief project description** built with **[technologies used]**. This project demonstrates my ability to **[skills demonstrated by the project]**. You can check out the repository [here](project_1_repository_link).
 
 ### [Project 2 Title](project_2_link)
 
@@ -36,10 +34,8 @@ I'm a passionate **[Your Job Title / Developer Role]** with experience in **[tec
 
 **[Project 2 Title]** is a **[brief project description]** built with **[technologies used]**. This project showcases my skills in **[skills demonstrated by the project]**. You can check out the repository [here](project_2_repository_link).
 
-## Get in Touch 📬
+## Contact Me
 
-- **[Personal Website / Blog]**(your_website_or_blog_link)
-- **[LinkedIn]**(your_linkedin_profile_link)
-- **[Twitter]**(your_twitter_profile_link)
+- **[LinkedIn]**(www.linkedin.com/in/andrew-r-lyon)
 
 
