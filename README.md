@@ -22,7 +22,7 @@ I have experience analyzing operational data, developing performance metrics, an
 
 ## Featured Projects
 
-### [Coffeehouse Operational Performance Analysis](project_1_link)
+### [Coffeehouse Operational Performance Analysis](https://andrew-r-lyon.github.io/Coffeehouse-Operational-Performance-Analysis/)
 
 ![Project 1 Screenshot](project_1_screenshot_url)
 
