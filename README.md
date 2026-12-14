@@ -28,7 +28,7 @@ I have experience analyzing operational data, developing performance metrics, an
 
 This project is an analysis of raw transaction data from 2 different POS systems using Power Query and Power BI. It demonstrates an end-to-end approach to data analytics, including ETL processes, data modeling, DAX development, and data storytelling through interactive visualizations.
 
-Explore the project repository [here](project_1_repository_link).
+Explore the project repository [here]((https://andrew-r-lyon.github.io/Coffeehouse-Operational-Performance-Analysis/)).
 
 ### [Coffeehouse Operating Hours Optimization](project_2_link)
 
