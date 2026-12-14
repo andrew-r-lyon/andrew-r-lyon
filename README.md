@@ -24,17 +24,17 @@ I have experience analyzing operational data, developing performance metrics, an
 
 ### [Coffeehouse Operational Performance Analysis](https://andrew-r-lyon.github.io/Coffeehouse-Operational-Performance-Analysis/)
 
-![Project 1 Screenshot](project_1_screenshot_url)
-
 This project is an analysis of raw transaction data from 2 different POS systems using Power Query and Power BI. It demonstrates an end-to-end approach to data analytics, including ETL processes, data modeling, DAX development, and data storytelling through interactive visualizations.
+
+<img width="587" height="374" alt="Data Model Screenshot" src="https://github.com/user-attachments/assets/caeb15f7-b8c0-4e17-afb5-b38a11797fc4" />
 
 Explore the project repository [here]((https://andrew-r-lyon.github.io/Coffeehouse-Operational-Performance-Analysis/)).
 
 ### [Coffeehouse Operating Hours Optimization](project_2_link)
 
-![Project 2 Screenshot](project_2_screenshot_url)
-
 This project explores the use of Excel and exported POS data to identify patterns in sales performance by day and hour of the week. Built using Excel PivotTables, it demonstrates data cleaning, transformation, exploratory analysis, and the use of historical sales trends to evaluate operating hours and inform business decisions.
+
+<img width="571" height="414" alt="image" src="https://github.com/user-attachments/assets/338aa856-6b04-49d3-a709-06e5e6db804f" />
 
 See more from this project's repository [here](project_2_repository_link).
 
