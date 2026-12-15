@@ -16,7 +16,7 @@ I have experience analyzing operational data, developing performance metrics, an
 
 **Business Intelligence:** Power BI, DAX, dashboard development, stakeholder management
 
-**Data Preparation:** Excel, Power Query, M language, SQL, data cleaning & transformation
+**Data Preparation:** Excel, Power Query, M language, data cleaning & transformation
 
 **Data Analysis:** KPI development, trend analysis, root cause analysis, process improvement
 
@@ -30,16 +30,17 @@ This project is an analysis of raw transaction data from 2 different POS systems
 
 Explore the project repository [here](https://andrew-r-lyon.github.io/Coffeehouse-Operational-Performance-Analysis/).
 
-### [Coffeehouse Operating Hours Optimization](project_2_link)
+### [Operating Hours Optimization & Forecasting](https://andrew-r-lyon.github.io/Coffeehouse-Operating-Hours-Optimization/).)
 
 This project explores the use of Excel and exported POS data to identify patterns in sales performance by day and hour of the week. Built using Excel PivotTables, it demonstrates data cleaning, transformation, exploratory analysis, and the use of historical sales trends to evaluate operating hours and inform business decisions.
 
-<img width="571" height="414" alt="image" src="https://github.com/user-attachments/assets/338aa856-6b04-49d3-a709-06e5e6db804f" />
+<img width="481" height="300" alt="Hour Optimization Stacked Chart" src="https://github.com/user-attachments/assets/1a5f2070-6c15-4abe-b125-816ee67278f1" />
 
-See more from this project's repository [here](project_2_repository_link).
+
+See more from this project's repository [here](https://andrew-r-lyon.github.io/Coffeehouse-Operating-Hours-Optimization/).
 
 ## Contact Me
 
 - **[LinkedIn]**(www.linkedin.com/in/andrew-r-lyon)
-
+- **Email**: andrewrlyon@gmail.com
 
