@@ -41,6 +41,6 @@ See more from this project's repository [here](https://andrew-r-lyon.github.io/C
 
 ## Contact Me
 
-- **[LinkedIn]**(www.linkedin.com/in/andrew-r-lyon)
+- [LinkedIn](www.linkedin.com/in/andrew-r-lyon)
 - **Email**: andrewrlyon@gmail.com
 
