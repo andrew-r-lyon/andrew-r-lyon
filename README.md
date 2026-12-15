@@ -28,7 +28,7 @@ This project is an analysis of raw transaction data from 2 different POS systems
 
 <img width="587" height="374" alt="Data Model Screenshot" src="https://github.com/user-attachments/assets/caeb15f7-b8c0-4e17-afb5-b38a11797fc4" />
 
-Explore the project repository [here]((https://andrew-r-lyon.github.io/Coffeehouse-Operational-Performance-Analysis/)).
+Explore the project repository [here](https://andrew-r-lyon.github.io/Coffeehouse-Operational-Performance-Analysis/).
 
 ### [Coffeehouse Operating Hours Optimization](project_2_link)
 
