@@ -31,13 +31,12 @@ This project is an analysis of raw transaction data from 2 different POS systems
 Explore the project repository [here](https://andrew-r-lyon.github.io/Coffeehouse-Operational-Performance-Analysis/).
 
 ### [Operating Hours Optimization & Forecasting](https://andrew-r-lyon.github.io/Coffeehouse-Operating-Hours-Optimization/)
-
 This project explores the use of Excel and exported POS data to identify patterns in sales performance by day and hour of the week. Built using Excel PivotTables, it demonstrates data cleaning, transformation, exploratory analysis, and the use of historical sales trends to evaluate operating hours and inform business decisions.
 
 <img width="481" height="300" alt="Hour Optimization Stacked Chart" src="https://github.com/user-attachments/assets/1a5f2070-6c15-4abe-b125-816ee67278f1" />
 
 
-See more from this project's repository [here](https://andrew-r-lyon.github.io/Coffeehouse-Operating-Hours-Optimization/).
+See more from this project's repository [here](https://andrew-r-lyon.github.io/Coffeehouse-Operating-Hour-Optimization/).
 
 ## Contact Me
 
